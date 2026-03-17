@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">StudentProfileApp</string>
+
+    <string name="student_name">Name: P.Lareina Shirlyn</string>
+    <string name="roll_number">Roll No: A23126552234</string>
+    <string name="course">Course: CSM-D</string>
+    <string name="email">Email: pulagalalareinashirlyn@gmail.com</string>
+    <string name="show_details">Show Details</string>
+</resources>
